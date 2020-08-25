@@ -5,6 +5,7 @@
 [Glow Worm Luciferin Binaries](https://github.com/sblantipodi/glow_worm_luciferin/releases)   
 [YouTube Videos](https://github.com/sblantipodi/firefly_luciferin/wiki/YouTube-Videos)  
 [Discord Server](https://github.com/sblantipodi/firefly_luciferin/wiki/Luciferin-Discord-server)
+[Linux Support](https://github.com/sblantipodi/firefly_luciferin/wiki/Linux-support)  
 
 ### Advanced
 [Compatible Hardware](https://github.com/sblantipodi/firefly_luciferin/wiki/Compatible-Hardware)  
