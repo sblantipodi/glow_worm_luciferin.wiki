@@ -2,7 +2,7 @@
 [Quick Start](https://github.com/sblantipodi/firefly_luciferin/wiki/Quick-start)  
 [Settings](https://github.com/sblantipodi/firefly_luciferin/wiki/Settings)  
 [Firefly Luciferin Binaries](https://github.com/sblantipodi/firefly_luciferin/releases)   
-[Glow Worm Luciferin Binaries](https://github.com/sblantipodi/glow_worm_luciferin/releases) 
+[Glow Worm Luciferin Binaries](https://github.com/sblantipodi/glow_worm_luciferin/releases)  
 [Update management](https://github.com/sblantipodi/firefly_luciferin/wiki/Luciferin-update-management)    
 [Linux Support](https://github.com/sblantipodi/firefly_luciferin/wiki/Linux-support)  
 [Known Problems](https://github.com/sblantipodi/firefly_luciferin/wiki/Known-Problems)   
