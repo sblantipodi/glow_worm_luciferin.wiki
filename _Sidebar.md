@@ -8,13 +8,13 @@
 [Aspect ratio](https://github.com/sblantipodi/firefly_luciferin/wiki/Aspect-ratio)  
 [Supported GPIO and Baud Rate](https://github.com/sblantipodi/firefly_luciferin/wiki/Supported-GPIO-and-Baud-Rate)  
 [Linux support](https://github.com/sblantipodi/firefly_luciferin/wiki/Linux-support)  
+[Compatible hardware](https://github.com/sblantipodi/firefly_luciferin/wiki/Compatible-Hardware)  
 [Known issues](https://github.com/sblantipodi/firefly_luciferin/wiki/Known-Issues)   
 [YouTube videos](https://github.com/sblantipodi/firefly_luciferin/wiki/YouTube-Videos)  
 [Discord server](https://github.com/sblantipodi/firefly_luciferin/wiki/Luciferin-Discord-server)  
 [Contribution](https://github.com/sblantipodi/firefly_luciferin/wiki/Contribute)   
 
 ### Advanced
-[Compatible hardware](https://github.com/sblantipodi/firefly_luciferin/wiki/Compatible-Hardware)  
 [Remote access (MQTT)](https://github.com/sblantipodi/firefly_luciferin/wiki/Remote-Access)     
 [Home Assistant integration](https://github.com/sblantipodi/firefly_luciferin/wiki/Home-Automation-configs)   
 [Why is it FAST?](https://github.com/sblantipodi/firefly_luciferin/wiki/Very-fast-capture)   
