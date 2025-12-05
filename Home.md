@@ -31,7 +31,7 @@ Here's a [**Quick Start guide**](https://github.com/sblantipodi/firefly_luciferi
 
 
 ## Firefly Luciferin (PC Software) + Glow Worm Luciferin (Firmware)
-[![Luciferin YouTube Video #1](https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/img/ambilight_viddeo.jpg)](https://youtu.be/Hd6BtPp40I0)
+[![Luciferin YouTube Video #1](https://github.com/sblantipodi/glow_worm_luciferin/blob/master/assets/img/ambilight_viddeo.jpg?raw=true)](https://youtu.be/Hd6BtPp40I0)
 
 #### (click the image above to watch it on YouTube)
 
